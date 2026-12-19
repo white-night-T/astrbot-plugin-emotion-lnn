@@ -52,7 +52,7 @@
 
 - embedding_url：本地 Ollama 地址，默认 http://127.0.0.1:11434
 - embedding_model：向量模型名，默认 bge-m3
-- focus_threshold：情绪触发阈值，默认 0.35
+- focus_threshold：情绪触发阈值，默认 0.435
 - user_weight：用户输入对 AI 情绪的影响权重
 - ai_weight：AI 回复对自身情绪的弱反馈权重
 
