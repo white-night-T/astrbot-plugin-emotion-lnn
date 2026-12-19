@@ -1,0 +1,32 @@
+{
+  "embedding_url": {
+    "description": "本地 Ollama 地址",
+    "type": "string",
+    "default": "http://127.0.0.1:11434",
+    "hint": "用于 bge-m3 向量分类的 Ollama 地址"
+  },
+  "embedding_model": {
+    "description": "向量模型名",
+    "type": "string",
+    "default": "bge-m3",
+    "hint": "需要提前在 Ollama 中下载"
+  },
+  "focus_threshold": {
+    "description": "情绪触发阈值",
+    "type": "float",
+    "default": 0.35,
+    "hint": "高于此值才认为明确流露该情绪"
+  },
+  "user_weight": {
+    "description": "用户情绪共鸣权重",
+    "type": "float",
+    "default": 0.6,
+    "hint": "控制用户输入对 AI 情绪的影响"
+  },
+  "ai_weight": {
+    "description": "AI 回复弱反馈权重",
+    "type": "float",
+    "default": 0.15,
+    "hint": "控制 AI 自己刚才的回复对情绪的余温影响"
+  }
+}

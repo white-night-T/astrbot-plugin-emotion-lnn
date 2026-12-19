@@ -1,0 +1,5 @@
+name: astrbot_plugin_emotion_lnn
+display_name: LNN 情绪惯性
+desc: 7 轴情绪状态、真实时间衰减、用户输入共鸣与 AI 自身弱反馈
+version: v0.1.0
+author: 白夜
